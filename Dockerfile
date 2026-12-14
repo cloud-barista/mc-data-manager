@@ -1,7 +1,7 @@
 ##############################################################
 ## Stage 1 - Go Build As builder
 ##############################################################
-FROM golang:1.25.0 AS builder
+FROM golang:1.26.12 AS builder
 WORKDIR /opt
 RUN go version
 COPY . .
