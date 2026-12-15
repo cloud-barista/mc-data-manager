@@ -164,7 +164,7 @@ require (
 	github.com/googleapis/gax-go/v2 v2.17.0 // indirect
 	github.com/jmespath/go-jmespath v0.4.0 // indirect
 	github.com/klauspost/compress v1.20.2 // indirect
-	github.com/labstack/echo/v4 v4.16.1
+	github.com/labstack/echo/v4 v4.16.3
 	github.com/montanaflynn/stats v0.7.1 // indirect
 	github.com/spf13/cast v1.7.0
 	github.com/spf13/viper v1.19.0
